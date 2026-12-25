@@ -24,7 +24,7 @@ scripts/t3-task.sh status <thread-id>
 
 `start` adds the directory to T3 Code if needed, waits for the agent, and prints the reply on stdout and the thread id on stderr. Capture both (`2>&1`) if you need the id. Use `send` with that id for follow-ups, so the agent keeps its context. Long tasks can take many minutes: run them in the background.
 
-The defaults are provider `antigravity` and model `gemini-4-carbon`. Override them with `T3_PROVIDER` and `T3_MODEL`. Model slugs known to the app are in `~/.t3/userdata/model-manifest.json`.
+The defaults are provider `antigravity` and model `gemini-4-carbon`. Override them with `T3_PROVIDER` and `T3_MODEL`. Availability depends on the account. If a model is not offered, `t3` rejects it and prints the models that are.
 
 | Exit code | Meaning |
 | --- | --- |
